@@ -1,0 +1,17 @@
+# Requirements for AI Trust & Safety Auditing Agent
+# Install with: pip install -r requirements.txt
+
+# Claude API client
+anthropic==0.40.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# JSON schema validation (for future use)
+jsonschema==4.19.0
+
+# Data handling
+pandas==2.1.0
+
+# PDF report generation (for future use)
+reportlab==4.0.5
